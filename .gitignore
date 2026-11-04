@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+backend/uploads/
+backend/processed/
+backend/database/*.db
+backend/*.pt
+backend/yolo/weights/*.pt
+.env
